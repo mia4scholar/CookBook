@@ -1,0 +1,206 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdf7f2;
+  color: #3a0000;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #8C001A;
+  color: #fff;
+  padding: 25px 0;
+}
+
+form {
+  margin: 25px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 5px;
+  border: 1px solid #d9c5b2;
+  background-color: #fffaf3;
+  color: #3a0000;
+}
+
+input:focus {
+  outline: 2px solid #8C001A;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #8C001A;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #b30024;
+}
+
+#mealsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 25px;
+  gap: 15px;
+}
+
+.meal-card {
+  background-color: #fffaf3;
+  border-radius: 10px;
+  width: 220px;
+  margin: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  border: 1px solid #e6d5c3;
+  transition: transform 0.2s;
+}
+
+.meal-card:hover {
+  transform: scale(1.05);
+}
+
+.meal-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.favorite-btn {
+  background: none;
+  border: none;
+  color: #8C001A;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.favorite-btn.active {
+  color: #b30024;
+}
+
+#errorMsg {
+  color: #8C001A;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+footer {
+  background-color: #f8efe5;
+  color: #3a0000;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  border-top: 2px solid #8C001A;
+}
+
+footer a {
+  color: #8C001A;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* modal styling */
+#mealModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  background-color: #fffaf3;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  text-align: left;
+  color: #3a0000;
+  position: relative;
+}
+
+#closeModal {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #8C001A;
+}
+
+#modalImg {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+#modalIngredients {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+.loading {
+  font-style: italic;
+  color: #8C001A;
+  font-weight: bold;
+}
+
+/* close button styling */
+.close-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  font-size: 22px;
+  border: none;
+  background: transparent;
+  color: #8C001A;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+.close-btn:hover {
+  transform: scale(1.2);
+  color: #b30024;
+}
+
+/* make sure modal covers everything */
+#mealModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* ensures it's on top */
+}
+
+.hidden {
+  display: none !important;
+}
+

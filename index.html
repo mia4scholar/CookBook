@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrutchfieldCooks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>CrutchfieldCooks</h1>
+        <p>List your favorite ingredient to get an idea for tonight's meal!</p>
+    </header>
+
+    <main>
+        <form id="mealForm">
+            <input type="text" id="ingredientInput" placeholder="Enter an ingredient..." required>
+            <button type="submit">Search</button>
+            <button type="button" id="randomBtn">Surprise Me!</button>
+            <button type="button" id="randomIngredientBtn">Random Ingredient</button>
+            <button type="button" id="favoritesBtn">❤ Favorites ❤</button>
+        </form>
+
+        <p id="errorMsg"></p>
+        <div id="mealsContainer"></div>
+    </main>
+
+    <!-- recipe detail modal -->
+    <div id="mealModal" class="hidden">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn">✖</button>
+            <h2 id="modalTitle"></h2>
+            <img id="modalImg" src="" alt="">
+            <p id="modalInstructions"></p>
+            <ul id="modalIngredients"></ul>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <p>Data from <a href="https://www.themealdb.com" target="_blank">TheMealDB</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
